@@ -1,7 +1,7 @@
 // ==========================================
 // 1. API & Global State Configuration
 // ==========================================
-const API_URL = "https://arts-of-flower-backend-1.onrender.com/api/products?page=0&size=100"
+const API_URL = "https://arts-of-flower-backend-1.onrender.com/api/products?page=0&size=100";
 const DEFAULT_FLOWER_IMG = "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=600&auto=format&fit=crop&q=80";
 
 window.flowerCatalog = [];
