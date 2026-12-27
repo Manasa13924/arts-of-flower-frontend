@@ -125,12 +125,12 @@ function updateBadges() {
 function updateHomeWishlistHearts() {
   const wishlist = getWishlist();
   
-  [1, 2, 3].forEach(id => {
+  [161, 115, 89].forEach(id => {
     const btn = document.getElementById(`wish-btn-${id}`);
     if (btn) btn.textContent = wishlist.includes(id) ? '❤️' : '🤍';
   });
 
-  [1, 2, 3].forEach(id => {
+  [161, 115, 89].forEach(id => {
     const imgEl = document.querySelector(`#featured-${id} img, [data-home-id="${id}"] img`);
     if (imgEl) {
       imgEl.style.cursor = 'pointer';
